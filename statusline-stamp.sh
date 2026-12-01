@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Hook helper for claude-status-line: records "now" for the current session.
+# Hook helper for claude-status-line (cache timer): records "now" for the current session.
 # Wire it to UserPromptSubmit and PostToolUse (see README). Claude Code passes
 # the hook payload as JSON on stdin; we only need session_id.
 
